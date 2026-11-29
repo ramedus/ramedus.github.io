@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ramedusastudios.tiltup",
+      "sha256_cert_fingerprints": [
+        "3A:70:C0:B9:4C:69:5A:EF:35:90:0C:8C:42:F4:5A:D7:B2:00:AB:8C:29:94:1A:8A:DD:E6:89:C8:C7:B6:D5:62"
+      ]
+    }
+  }
+]
